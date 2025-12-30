@@ -1,0 +1,12 @@
+torch>=2.4.0
+transformers>=4.44.0
+accelerate>=0.33.0
+deepspeed>=0.14.4
+timm>=1.0.8
+einops
+wandb
+bitsandbytes
+scikit-learn
+Pillow
+sentencepiece
+protobuf

@@ -1,0 +1,26 @@
+# AdVisor Labeling Requirements
+# For Vast.ai H100/H200 instances
+
+# IMPORTANT: Install transformers from source for Qwen2-VL support
+# This is handled by run.sh automatically
+
+# Core (transformers installed from git in run.sh)
+torch>=2.1.0
+accelerate>=0.25.0
+
+# Qwen2-VL specific
+qwen-vl-utils
+
+# Quantization
+bitsandbytes>=0.42.0
+
+# Image processing
+pillow>=10.0.0
+
+# Utilities
+tqdm
+sentencepiece
+protobuf
+
+# Optional: for faster HuggingFace downloads
+hf_transfer
